@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple (India) - WWDC26 Clone</title>
+    <meta name="description" content="Clone of Apple's India homepage featuring WWDC26, MacBook Air, iPhone, and Apple Intelligence.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Global Navigation -->
+    <header class="global-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo" aria-label="Apple Homepage">
+                <svg viewBox="0 0 18 18" width="18" height="18" fill="currentColor">
+                    <path d="M15.56 10.1c-.04-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.73-1.78-3.32-1.83-1.42-.15-2.78.84-3.5.84-.72 0-1.85-.82-3.05-.8-1.57.02-3.03.92-3.84 2.33-1.65 2.86-.42 7.1 1.18 9.4 1.54 2.22 3.02 2.18 3.52 2.16.48-.02 1.34-.58 2.38-.58 1.03 0 1.83.58 2.34.58.5.02 1.9-.06 3.1-1.8 1.22-1.78 1.72-3.5 1.74-3.6-.04-.02-2.38-.9-2.43-3.63zM12.98 3.32c.63-.78 1.06-1.85.94-2.93-.92.04-2.04.62-2.7 1.4-.58.67-1.08 1.76-.94 2.8 1.02.08 2.07-.48 2.7-1.27z"/>
+                </svg>
+            </a>
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="#" id="nav-store">Store</a>
+                <a href="#" id="nav-mac">Mac</a>
+                <a href="#" id="nav-ipad">iPad</a>
+                <a href="#" id="nav-iphone">iPhone</a>
+                <a href="#" id="nav-watch">Watch</a>
+                <a href="#" id="nav-airpods">AirPods</a>
+                <a href="#" id="nav-tv-home">TV & Home</a>
+                <a href="#" id="nav-entertainment">Entertainment</a>
+                <a href="#" id="nav-accessories">Accessories</a>
+                <a href="#" id="nav-support">Support</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="nav-icon" id="nav-search" aria-label="Search apple.com">
+                    <svg viewBox="0 0 18 18" width="18" height="18" fill="currentColor">
+                        <path d="M16.92 15.62l-4.1-4.1c.9-1.2 1.4-2.7 1.4-4.3C14.22 3.4 11.22.4 7.42.4S.62 3.4.62 7.2s3 6.8 6.8 6.8c1.6 0 3.1-.5 4.3-1.4l4.1 4.1c.2.2.5.3.7.3s.5-.1.7-.3c.4-.4.4-1 0-1.4zM2.62 7.2c0-2.6 2.1-4.7 4.8-4.7s4.8 2.1 4.8 4.7-2.1 4.7-4.8 4.7-4.8-2.1-4.8-4.7z"/>
+                    </svg>
+                </a>
+                <a href="#" class="nav-icon" id="nav-bag" aria-label="Shopping Bag">
+                    <svg viewBox="0 0 18 18" width="18" height="18" fill="currentColor">
+                        <path d="M14.62 5.2h-2.1c-.2-2.1-1.9-3.8-4.1-3.8S4.32 3.1 4.12 5.2h-2.1c-.8 0-1.4.6-1.4 1.4v8.5c0 1.2 1 2.2 2.2 2.2h10.4c1.2 0 2.2-1 2.2-2.2V6.6c0-.8-.6-1.4-1.4-1.4zM8.42 2.8c1.3 0 2.3.9 2.5 2.4H5.92c.2-1.5 1.2-2.4 2.5-2.4zm6.8 12.3c0 .4-.3.8-.8.8H4.02c-.5 0-.8-.4-.8-.8V6.6h12v8.5z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub-navigation Promo Banner -->
+    <div class="promo-banner">
+        <div class="promo-container">
+            <span>Get up to 6 months of No Cost EMI* plus up to ₹10000 instant cashback* on selected products with eligible cards. <a href="#" id="promo-shop-link">Shop <span class="chevron">&gt;</span></a></span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section: WWDC26 -->
+        <section class="hero wwdc-hero">
+            <div class="hero-content">
+                <div class="wwdc-logo-container">
+                    <span class="wwdc-glow-bg"></span>
+                    <h1 class="wwdc-title">WWDC26</h1>
+                </div>
+                <p class="hero-headline">New Siri AI powered by Apple Intelligence. Expanded child safety features. And helpful updates all around.</p>
+                <p class="hero-subtext">Coming later this year</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" id="btn-explore-wwdc">Explore the previews</a>
+                    <a href="#" class="btn btn-secondary" id="btn-watch-wwdc">Watch the keynote</a>
+                </div>
+            </div>
+            <div class="hero-media">
+                <img src="images/hero_wwdc26.png" alt="Apple WWDC26 mockup showing MacBook Air, Apple Watch, iPad Air, and iPhone lineup displaying Siri interface" class="responsive-img hero-img">
+            </div>
+        </section>
+
+        <!-- Section 2: MacBook Air -->
+        <section class="product-banner macbook-air-section">
+            <div class="product-content">
+                <h2 class="product-title">MacBook Air</h2>
+                <p class="product-subtitle">Now supercharged by M5.</p>
+                <div class="product-buttons">
+                    <a href="#" class="btn btn-primary" id="btn-learn-macbook">Learn more</a>
+                    <a href="#" class="btn btn-secondary" id="btn-buy-macbook">Buy</a>
+                </div>
+            </div>
+            <div class="product-media">
+                <img src="images/macbook_air_m5.png" alt="MacBook Air M5 laptops stacked diagonally" class="responsive-img">
+            </div>
+        </section>
+
+        <!-- Section 3: iPhone -->
+        <section class="product-banner iphone-section">
+            <div class="product-content">
+                <h2 class="product-title">iPhone</h2>
+                <p class="product-subtitle">Meet the latest iPhone line-up.</p>
+                <div class="product-buttons">
+                    <a href="#" class="btn btn-primary" id="btn-learn-iphone">Learn more</a>
+                    <a href="#" class="btn btn-secondary" id="btn-shop-iphone">Shop iPhone</a>
+                </div>
+            </div>
+            <div class="product-media">
+                <img src="images/iphone_lineup.png" alt="iPhone 16 lineup showcasing multiple vibrant colors" class="responsive-img">
+            </div>
+        </section>
+
+        <!-- Section 4: Grid Layout -->
+        <section class="products-grid">
+            <!-- Card 1: Child Safety -->
+            <div class="grid-card child-safety-card">
+                <div class="card-content light-text">
+                    <h3 class="card-title">Child Safety</h3>
+                    <p class="card-subtitle">Intuitive parental controls. Designed for families.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-primary" id="btn-learn-childsafety">Learn more</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/child_safety.png" alt="Father and daughter interacting happily with technology">
+                </div>
+            </div>
+
+            <!-- Card 2: Mac for Students -->
+            <div class="grid-card mac-students-card">
+                <div class="card-content light-text">
+                    <h3 class="card-title">Mac for students</h3>
+                    <p class="card-subtitle">No matter what you do, ace it with Mac.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-primary" id="btn-learn-students">Learn more</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/mac_for_students.png" alt="Student using Mac in a stylish study environment">
+                </div>
+            </div>
+
+            <!-- Card 3: iPad Air -->
+            <div class="grid-card ipad-air-card">
+                <div class="card-content">
+                    <h3 class="card-title ipad-title-logo">
+                        <span>iPad <span class="italic-air">air</span></span>
+                    </h3>
+                    <p class="card-subtitle">Now supercharged by M4.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-primary" id="btn-learn-ipad">Learn more</a>
+                        <a href="#" class="btn btn-secondary" id="btn-buy-ipad">Buy</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/ipad_air_m4.png" alt="iPad Air stacked diagonally showcasing display">
+                </div>
+            </div>
+
+            <!-- Card 4: AirPods Pro 3 -->
+            <div class="grid-card airpods-pro-card">
+                <div class="card-content light-text">
+                    <h3 class="card-title">AirPods Pro 3</h3>
+                    <p class="card-subtitle">The world's best in-ear Active Noise Cancellation.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-light" id="btn-learn-airpods">Learn more</a>
+                        <a href="#" class="btn btn-secondary-light" id="btn-buy-airpods">Buy</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/airpods_pro_3.png" alt="AirPods Pro 3 in dark atmospheric lighting">
+                </div>
+            </div>
+
+            <!-- Card 5: Watch Series 11 -->
+            <div class="grid-card watch-card">
+                <div class="card-content">
+                    <h3 class="card-title watch-title-logo">
+                        <svg viewBox="0 0 18 18" width="18" height="18" fill="currentColor">
+                            <path d="M15.56 10.1c-.04-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.73-1.78-3.32-1.83-1.42-.15-2.78.84-3.5.84-.72 0-1.85-.82-3.05-.8-1.57.02-3.03.92-3.84 2.33-1.65 2.86-.42 7.1 1.18 9.4 1.54 2.22 3.02 2.18 3.52 2.16.48-.02 1.34-.58 2.38-.58 1.03 0 1.83.58 2.34.58.5.02 1.9-.06 3.1-1.8 1.22-1.78 1.72-3.5 1.74-3.6-.04-.02-2.38-.9-2.43-3.63zM12.98 3.32c.63-.78 1.06-1.85.94-2.93-.92.04-2.04.62-2.7 1.4-.58.67-1.08 1.76-.94 2.8 1.02.08 2.07-.48 2.7-1.27z"/>
+                        </svg>
+                        WATCH
+                        <span class="series-tag">SERIES 11</span>
+                    </h3>
+                    <p class="card-subtitle">The ultimate watch for a healthy life.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-primary" id="btn-learn-watch">Learn more</a>
+                        <a href="#" class="btn btn-secondary" id="btn-buy-watch">Buy</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/apple_watch_series_11.png" alt="Apple Watch Series 11 closeup">
+                </div>
+            </div>
+
+            <!-- Card 6: Trade In -->
+            <div class="grid-card tradein-card">
+                <div class="card-content">
+                    <h3 class="card-title trade-title-logo">
+                        <svg viewBox="0 0 18 18" width="18" height="18" fill="currentColor">
+                            <path d="M15.56 10.1c-.04-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.73-1.78-3.32-1.83-1.42-.15-2.78.84-3.5.84-.72 0-1.85-.82-3.05-.8-1.57.02-3.03.92-3.84 2.33-1.65 2.86-.42 7.1 1.18 9.4 1.54 2.22 3.02 2.18 3.52 2.16.48-.02 1.34-.58 2.38-.58 1.03 0 1.83.58 2.34.58.5.02 1.9-.06 3.1-1.8 1.22-1.78 1.72-3.5 1.74-3.6-.04-.02-2.38-.9-2.43-3.63zM12.98 3.32c.63-.78 1.06-1.85.94-2.93-.92.04-2.04.62-2.7 1.4-.58.67-1.08 1.76-.94 2.8 1.02.08 2.07-.48 2.7-1.27z"/>
+                        </svg>
+                        Trade In
+                    </h3>
+                    <p class="card-subtitle">Upgrade and save.</p>
+                    <div class="card-buttons">
+                        <a href="#" class="btn btn-primary" id="btn-estimate-tradein">Get your estimate</a>
+                    </div>
+                </div>
+                <div class="card-bg">
+                    <img src="images/apple_trade_in.png" alt="Apple Trade In box and iPhone insertion">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Apple TV+ Carousel Slider -->
+        <section class="appletv-carousel">
+            <div class="carousel-track">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active" id="slide-1">
+                    <div class="slide-content">
+                        <div class="tv-logo-row">
+                            <svg class="tv-logo" viewBox="0 0 18 18" width="24" height="24" fill="currentColor">
+                                <path d="M15.56 10.1c-.04-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.73-1.78-3.32-1.83-1.42-.15-2.78.84-3.5.84-.72 0-1.85-.82-3.05-.8-1.57.02-3.03.92-3.84 2.33-1.65 2.86-.42 7.1 1.18 9.4 1.54 2.22 3.02 2.18 3.52 2.16.48-.02 1.34-.58 2.38-.58 1.03 0 1.83.58 2.34.58.5.02 1.9-.06 3.1-1.8 1.22-1.78 1.72-3.5 1.74-3.6-.04-.02-2.38-.9-2.43-3.63zM12.98 3.32c.63-.78 1.06-1.85.94-2.93-.92.04-2.04.62-2.7 1.4-.58.67-1.08 1.76-.94 2.8 1.02.08 2.07-.48 2.7-1.27z"/>
+                            </svg>
+                            <span class="tv-text">tv</span>
+                        </div>
+                        <div class="slide-details">
+                            <a href="#" class="btn btn-white" id="btn-stream-pluribus">Stream now</a>
+                            <span class="slide-description"><strong>Drama</strong> &bull; Happiness is a state of mind.</span>
+                        </div>
+                    </div>
+                    <div class="slide-bg">
+                        <img src="images/apple_tv_pluribus.png" alt="Pluribus on Apple TV+ billboard preview">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slider Controls -->
+            <div class="carousel-nav">
+                <div class="dots-container">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                    <span class="dot" data-slide="5"></span>
+                    <span class="dot" data-slide="6"></span>
+                    <span class="dot" data-slide="7"></span>
+                </div>
+                <button class="play-pause-btn" aria-label="Pause Carousel">
+                    <svg viewBox="0 0 18 18" width="12" height="12" fill="currentColor">
+                        <rect x="4" y="3" width="3" height="12" rx="1"></rect>
+                        <rect x="11" y="3" width="3" height="12" rx="1"></rect>
+                    </svg>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="global-footer">
+        <div class="footer-container">
+            <!-- Footnotes -->
+            <section class="footer-footnotes" aria-label="Footnotes">
+                <p>*No Cost EMI is available with the purchase of an <a href="#">eligible product</a> made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer's terms and conditions. Minimum order spend applies as per your card issuer's threshold. No Cost EMI is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without prior notice. <a href="#">Terms apply</a>.</p>
+                <p><sup>&Dagger;</sup>Instant cashback is available with the purchase of an <a href="#">eligible product</a> with qualifying American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001 applies. <a href="#">Click here</a> to see instant cashback amounts and eligible devices. Instant cashback is available for up to two orders per rolling 90-day period with an eligible card. Card eligibility is subject to terms and conditions between you and your card issuer. Total transaction value is calculated after any trade-in credit or eligible discount is applied. Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being recalculated, and any refund may be adjusted to account for instant cashback clawback; this may result in no refund being made to you. Offer may be revised or withdrawn at any time without prior notice. <a href="#">Additional terms apply</a>. Instant cashback is not available to business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant cashback.</p>
+                <p>A subscription is required for Apple TV+.</p>
+                <p>Features are subject to change. Some features, applications and services may not be available in all regions or all languages.</p>
+            </section>
+            
+            <hr class="footer-divider">
+
+            <!-- Footer Directory links -->
+            <nav class="footer-directory" aria-label="Apple Directory">
+                <!-- Column 1 -->
+                <div class="directory-column">
+                    <input type="checkbox" id="directory-col-1">
+                    <label for="directory-col-1" class="column-title">Shop and Learn</label>
+                    <ul class="column-links">
+                        <li><a href="#">Store</a></li>
+                        <li><a href="#">Mac</a></li>
+                        <li><a href="#">iPad</a></li>
+                        <li><a href="#">iPhone</a></li>
+                        <li><a href="#">Watch</a></li>
+                        <li><a href="#">AirPods</a></li>
+                        <li><a href="#">TV & Home</a></li>
+                        <li><a href="#">AirTag</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                    
+                    <input type="checkbox" id="directory-col-1b">
+                    <label for="directory-col-1b" class="column-title">Apple Wallet</label>
+                    <ul class="column-links">
+                        <li><a href="#">Wallet</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="directory-column">
+                    <input type="checkbox" id="directory-col-2">
+                    <label for="directory-col-2" class="column-title">Account</label>
+                    <ul class="column-links">
+                        <li><a href="#">Manage Your Apple ID</a></li>
+                        <li><a href="#">Apple Store Account</a></li>
+                        <li><a href="#">iCloud.com</a></li>
+                    </ul>
+
+                    <input type="checkbox" id="directory-col-2b">
+                    <label for="directory-col-2b" class="column-title">Entertainment</label>
+                    <ul class="column-links">
+                        <li><a href="#">Apple One</a></li>
+                        <li><a href="#">Apple TV+</a></li>
+                        <li><a href="#">Apple Music</a></li>
+                        <li><a href="#">Apple Arcade</a></li>
+                        <li><a href="#">Apple Fitness+</a></li>
+                        <li><a href="#">Apple Podcasts</a></li>
+                        <li><a href="#">Apple Books</a></li>
+                        <li><a href="#">App Store</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3 -->
+                <div class="directory-column">
+                    <input type="checkbox" id="directory-col-3">
+                    <label for="directory-col-3" class="column-title">Apple Store</label>
+                    <ul class="column-links">
+                        <li><a href="#">Find a Store</a></li>
+                        <li><a href="#">Genius Bar</a></li>
+                        <li><a href="#">Today at Apple</a></li>
+                        <li><a href="#">Group Reservations</a></li>
+                        <li><a href="#">Apple Camp</a></li>
+                        <li><a href="#">Apple Trade In</a></li>
+                        <li><a href="#">Ways to Buy</a></li>
+                        <li><a href="#">Recycling Programme</a></li>
+                        <li><a href="#">Order Status</a></li>
+                        <li><a href="#">Shopping Help</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4 -->
+                <div class="directory-column">
+                    <input type="checkbox" id="directory-col-4">
+                    <label for="directory-col-4" class="column-title">For Business</label>
+                    <ul class="column-links">
+                        <li><a href="#">Apple and Business</a></li>
+                        <li><a href="#">Shop for Business</a></li>
+                    </ul>
+
+                    <input type="checkbox" id="directory-col-4b">
+                    <label for="directory-col-4b" class="column-title">For Education</label>
+                    <ul class="column-links">
+                        <li><a href="#">Apple and Education</a></li>
+                        <li><a href="#">Shop for Education</a></li>
+                        <li><a href="#">Shop for University</a></li>
+                    </ul>
+
+                    <input type="checkbox" id="directory-col-4c">
+                    <label for="directory-col-4c" class="column-title">For Healthcare</label>
+                    <ul class="column-links">
+                        <li><a href="#">Apple and Healthcare</a></li>
+                    </ul>
+
+                    <input type="checkbox" id="directory-col-4d">
+                    <label for="directory-col-4d" class="column-title">For Government</label>
+                    <ul class="column-links">
+                        <li><a href="#">Apple and Government</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 5 -->
+                <div class="directory-column">
+                    <input type="checkbox" id="directory-col-5">
+                    <label for="directory-col-5" class="column-title">Apple Values</label>
+                    <ul class="column-links">
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Environment</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Supply Chain Innovation</a></li>
+                    </ul>
+
+                    <input type="checkbox" id="directory-col-5b">
+                    <label for="directory-col-5b" class="column-title">About Apple</label>
+                    <ul class="column-links">
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Apple Leadership</a></li>
+                        <li><a href="#">Career Opportunities</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Ethics & Compliance</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Contact Apple</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <hr class="footer-divider">
+
+            <!-- Footer Bottom Bar -->
+            <section class="footer-bottom">
+                <div class="footer-shop">
+                    More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 000800 040 1966.
+                </div>
+                <hr class="bottom-divider-mobile">
+                <div class="footer-legal-copyright">
+                    <span class="copyright">Copyright &copy; 2026 Apple Inc. All rights reserved.</span>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">Sales Policy</a>
+                        <a href="#">Legal</a>
+                        <a href="#">Site Map</a>
+                    </div>
+                    <a href="#" class="country-link">India</a>
+                </div>
+            </section>
+        </div>
+    </footer>
+</body>
+</html>

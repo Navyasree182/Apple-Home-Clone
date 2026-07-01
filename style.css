@@ -1,0 +1,989 @@
+/* Global Styles & Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --color-bg-dark: #000000;
+    --color-bg-light: #ffffff;
+    --color-bg-grey: #f5f5f7;
+    --color-text-dark: #1d1d1f;
+    --color-text-light: #f5f5f7;
+    --color-text-grey: #86868b;
+    --color-link: #0066cc;
+    --color-link-hover: #0077ed;
+    --color-border: #d2d2d7;
+    
+    --nav-height: 48px;
+    --transition-speed: 0.3s;
+    --transition-bounce: cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-light);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+a {
+    color: var(--color-link);
+    text-decoration: none;
+    transition: color var(--transition-speed) ease;
+}
+
+a:hover {
+    color: var(--color-link-hover);
+    text-decoration: underline;
+}
+
+/* Typography Utility */
+h1, h2, h3, h4 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* Global Buttons */
+.btn {
+    display: inline-block;
+    font-size: 14px;
+    line-height: 1.17648;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    min-width: 28px;
+    padding: 8px 16px;
+    border-radius: 980px;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all var(--transition-speed) var(--transition-bounce);
+    border: 1px solid transparent;
+    text-decoration: none !important;
+}
+
+.btn-primary {
+    background-color: #0071e3;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #0077ed;
+    transform: scale(1.04);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border-color: #0071e3;
+    color: #0071e3;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(0, 113, 227, 0.05);
+    color: #0077ed;
+    border-color: #0077ed;
+    transform: scale(1.04);
+}
+
+.btn-light {
+    background-color: #ffffff;
+    color: #1d1d1f;
+}
+
+.btn-light:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: scale(1.04);
+}
+
+.btn-secondary-light {
+    background-color: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.btn-secondary-light:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.04);
+}
+
+.btn-white {
+    background-color: #ffffff;
+    color: #1d1d1f;
+    font-weight: 500;
+    padding: 12px 24px;
+}
+
+.btn-white:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Global Navigation Bar */
+.global-nav {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--nav-height);
+    background-color: rgba(22, 22, 23, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    z-index: 9999;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-container {
+    max-width: 1024px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo, .nav-icon {
+    color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    transition: color var(--transition-speed) ease;
+}
+
+.nav-logo:hover, .nav-icon:hover {
+    color: #ffffff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    transition: color var(--transition-speed) ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 24px;
+}
+
+/* Sub Navigation Promo Banner */
+.promo-banner {
+    background-color: #1d1d1f;
+    border-bottom: 1px solid #333336;
+    padding: 12px 22px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.promo-container {
+    max-width: 1024px;
+    margin: 0 auto;
+    font-size: 12px;
+    letter-spacing: -0.01em;
+    font-weight: 300;
+}
+
+.promo-container a {
+    color: #2997ff;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.promo-container a:hover {
+    color: #51a8ff;
+    text-decoration: underline;
+}
+
+.promo-container .chevron {
+    font-family: monospace;
+    font-size: 10px;
+    margin-left: 2px;
+}
+
+/* Hero Section: WWDC26 */
+.wwdc-hero {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 0px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 22px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Glow Background for WWDC26 Logo */
+.wwdc-logo-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+.wwdc-glow-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 250px;
+    height: 120px;
+    background: radial-gradient(circle, rgba(147, 51, 234, 0.4) 0%, rgba(59, 130, 246, 0.4) 30%, rgba(249, 115, 22, 0.2) 70%, transparent 100%);
+    filter: blur(25px);
+    z-index: 1;
+    pointer-events: none;
+    animation: glow-pulse 6s infinite alternate ease-in-out;
+}
+
+@keyframes glow-pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.2);
+        opacity: 1;
+    }
+}
+
+.wwdc-title {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    background: linear-gradient(135deg, #ffffff 40%, #e2e8f0 70%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-headline {
+    font-size: 24px;
+    line-height: 1.25;
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    margin-bottom: 8px;
+    color: #f5f5f7;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--color-text-grey);
+    margin-bottom: 24px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.hero-media {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 22px;
+    position: relative;
+    z-index: 2;
+    transform: translateY(10px);
+}
+
+.hero-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+}
+
+/* Product Banners (MacBook Air & iPhone) */
+.product-banner {
+    padding-top: 55px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.macbook-air-section {
+    background-color: var(--color-bg-grey);
+}
+
+.iphone-section {
+    background-color: #fafafa;
+    border-top: 12px solid #ffffff;
+}
+
+.product-content {
+    max-width: 800px;
+    padding: 0 22px;
+    z-index: 10;
+}
+
+.product-title {
+    font-size: 56px;
+    line-height: 1.07143;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    color: var(--color-text-dark);
+}
+
+.product-subtitle {
+    font-size: 24px;
+    line-height: 1.16667;
+    font-weight: 400;
+    letter-spacing: 0.009em;
+    margin-top: 6px;
+    color: var(--color-text-dark);
+}
+
+.product-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 14px;
+    margin-bottom: 30px;
+}
+
+.product-media {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+}
+
+.product-media img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    max-height: 400px;
+    display: block;
+}
+
+/* Responsive Image Utility */
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Grid Layout Products Section */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 12px;
+    background-color: #ffffff;
+}
+
+.grid-card {
+    height: 580px;
+    position: relative;
+    border-radius: 0px; /* Traditional clean layout borders */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    text-align: center;
+    background-color: var(--color-bg-grey);
+}
+
+.card-content {
+    max-width: 380px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 20;
+}
+
+.card-title {
+    font-size: 40px;
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.002em;
+    color: var(--color-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.card-title svg {
+    margin-bottom: 2px;
+}
+
+.card-subtitle {
+    font-size: 18px;
+    line-height: 1.25;
+    font-weight: 400;
+    letter-spacing: 0.007em;
+    margin-top: 8px;
+    color: var(--color-text-grey);
+}
+
+.card-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.card-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.card-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s var(--transition-bounce);
+}
+
+.grid-card:hover .card-bg img {
+    transform: scale(1.03);
+}
+
+/* Card Specific Theme Overrides */
+.light-text .card-title,
+.light-text .card-subtitle {
+    color: #ffffff !important;
+}
+
+/* Individual Card Styling */
+.child-safety-card {
+    background-color: #0b0c10;
+}
+
+.mac-students-card {
+    background-color: #17181c;
+}
+
+.ipad-air-card {
+    background-color: #f1f7fb;
+}
+
+.ipad-title-logo {
+    color: #1d1d1f;
+}
+
+.italic-air {
+    font-style: italic;
+    font-weight: 300;
+    color: #0071e3;
+    font-family: inherit;
+}
+
+.airpods-pro-card {
+    background-color: #000000;
+}
+
+.watch-card {
+    background-color: #fafafa;
+}
+
+.watch-title-logo {
+    font-size: 32px;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+}
+
+.watch-title-logo svg {
+    width: 22px;
+    height: 22px;
+}
+
+.series-tag {
+    color: #e30000;
+    font-size: 12px;
+    font-weight: 700;
+    vertical-align: super;
+    margin-left: 4px;
+    letter-spacing: 0.02em;
+}
+
+.tradein-card {
+    background-color: #fafafa;
+}
+
+.trade-title-logo svg {
+    color: #000000;
+    width: 24px;
+    height: 24px;
+}
+
+/* Apple TV+ Full-width Slider */
+.appletv-carousel {
+    position: relative;
+    background-color: #000000;
+    padding: 0px;
+    height: 600px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-track {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 70px;
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tv-logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.tv-logo {
+    width: 32px;
+    height: 32px;
+}
+
+.tv-text {
+    font-size: 26px;
+    font-weight: 600;
+    margin-left: 2px;
+    letter-spacing: -0.03em;
+}
+
+.slide-details {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.slide-description {
+    color: #ffffff;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+}
+
+.slide-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.slide-bg::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+}
+
+.slide-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Slider navigation */
+.carousel-nav {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    z-index: 20;
+}
+
+.dots-container {
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all var(--transition-speed) ease;
+}
+
+.dot.active {
+    background-color: #ffffff;
+    width: 24px;
+    border-radius: 4px;
+}
+
+.play-pause-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color var(--transition-speed) ease;
+    padding: 4px;
+}
+
+.play-pause-btn:hover {
+    color: #ffffff;
+}
+
+/* Footer Section */
+.global-footer {
+    background-color: var(--color-bg-grey);
+    color: var(--color-text-grey);
+    padding: 30px 22px;
+    font-size: 11px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.footer-container {
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.footer-footnotes {
+    padding-bottom: 18px;
+}
+
+.footer-footnotes p {
+    margin-bottom: 10px;
+}
+
+.footer-footnotes a {
+    color: #515154;
+    text-decoration: underline;
+}
+
+.footer-footnotes a:hover {
+    color: var(--color-text-dark);
+}
+
+.footer-divider {
+    border: 0;
+    height: 1px;
+    background-color: var(--color-border);
+    margin: 0 0 20px 0;
+}
+
+/* Footer Directory links */
+.footer-directory {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.directory-column {
+    flex: 1;
+}
+
+.directory-column input[type="checkbox"] {
+    display: none;
+}
+
+.column-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.column-links {
+    list-style: none;
+    padding: 0;
+}
+
+.column-links li {
+    margin-bottom: 8px;
+}
+
+.column-links a {
+    color: #515154;
+    text-decoration: none;
+    transition: color var(--transition-speed) ease;
+}
+
+.column-links a:hover {
+    color: var(--color-text-dark);
+    text-decoration: underline;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+    padding-top: 15px;
+}
+
+.footer-shop {
+    margin-bottom: 15px;
+    color: var(--color-text-grey);
+}
+
+.footer-shop a {
+    color: var(--color-link);
+    text-decoration: underline;
+}
+
+.bottom-divider-mobile {
+    display: none;
+}
+
+.footer-legal-copyright {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.copyright {
+    color: var(--color-text-grey);
+}
+
+.legal-links {
+    display: flex;
+    gap: 10px;
+}
+
+.legal-links a {
+    color: #515154;
+    border-right: 1px solid var(--color-border);
+    padding-right: 10px;
+}
+
+.legal-links a:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.legal-links a:hover {
+    color: var(--color-text-dark);
+    text-decoration: underline;
+}
+
+.country-link {
+    color: #515154;
+}
+
+.country-link:hover {
+    color: var(--color-text-dark);
+    text-decoration: underline;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile view styling (under 768px) */
+@media (max-width: 768px) {
+    /* Navigation adjustments */
+    .nav-links {
+        display: none; /* Apple's mobile menu toggles via burger icon, for clone we simplify nav links */
+    }
+    
+    .nav-container {
+        padding: 0 16px;
+    }
+    
+    /* Hero WWDC26 adjustments */
+    .wwdc-title {
+        font-size: 40px;
+    }
+    
+    .hero-headline {
+        font-size: 18px;
+    }
+    
+    .hero-subtext {
+        font-size: 15px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 260px;
+    }
+    
+    /* Product banner adjustments */
+    .product-title {
+        font-size: 38px;
+    }
+    
+    .product-subtitle {
+        font-size: 18px;
+    }
+    
+    .product-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .product-buttons .btn {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Grid cards adjustments */
+    .products-grid {
+        grid-template-columns: 1fr; /* Single column */
+        gap: 12px;
+        padding: 12px;
+    }
+    
+    .grid-card {
+        height: 500px;
+        padding-top: 40px;
+    }
+    
+    .card-title {
+        font-size: 32px;
+    }
+    
+    .card-subtitle {
+        font-size: 16px;
+    }
+    
+    /* Footer links layout accordion style */
+    .footer-directory {
+        flex-direction: column;
+    }
+    
+    .directory-column {
+        border-bottom: 1px solid var(--color-border);
+    }
+    
+    .column-title {
+        padding: 12px 0;
+        margin-bottom: 0;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .column-title::after {
+        content: '+';
+        font-weight: normal;
+        font-size: 14px;
+        color: var(--color-text-dark);
+        transition: transform var(--transition-speed) ease;
+    }
+    
+    .column-links {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+    }
+    
+    /* Toggle behavior via CSS checkboxes */
+    .directory-column input[type="checkbox"]:checked ~ .column-links {
+        max-height: 400px;
+    }
+    
+    .directory-column input[type="checkbox"]:checked ~ .column-title::after {
+        content: '-';
+    }
+    
+    .bottom-divider-mobile {
+        display: block;
+        border: 0;
+        height: 1px;
+        background-color: var(--color-border);
+        margin: 15px 0;
+    }
+    
+    .footer-legal-copyright {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .legal-links {
+        flex-wrap: wrap;
+    }
+}
+
+/* Small mobile overrides */
+@media (max-width: 480px) {
+    .wwdc-title {
+        font-size: 36px;
+    }
+    
+    .product-title {
+        font-size: 32px;
+    }
+}
